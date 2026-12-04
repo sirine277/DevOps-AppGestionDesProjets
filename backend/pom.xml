@@ -30,8 +30,11 @@
         <tag/>
         <url/>
     </scm>
-    <properties>
+        <properties>
         <java.version>17</java.version>
+        <sonar.host.url>http://192.168.33.10:9000</sonar.host.url>
+        <sonar.projectKey>gestion-projets</sonar.projectKey>
+        <sonar.projectName>AppGestionDesProjets</sonar.projectName>
     </properties>
     <dependencies>
         <dependency>
